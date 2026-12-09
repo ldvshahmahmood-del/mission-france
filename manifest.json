@@ -1,0 +1,11 @@
+{
+  "name": "Mission France",
+  "short_name": "Mission France",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#F4E8CE",
+  "theme_color": "#15294B",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
